@@ -1,0 +1,13 @@
+SURPRISE POUR FALLOU MBACKE
+
+Cette version comprend :
+- vos deux photos ;
+- le texte d'amour ;
+- « Weurseuk » de Jahman X-Press en audio uniquement ;
+- des cœurs animés qui montent en continu.
+
+Le site tente de lancer la chanson dès son ouverture.
+IMPORTANT : certains navigateurs bloquent automatiquement les musiques avec son.
+Si cela arrive, il suffit d'appuyer une fois sur lecture dans le lecteur audio.
+Aucune vidéo n'est intégrée.
+Ouvrez index.html dans un navigateur pour découvrir la page.
